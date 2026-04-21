@@ -1,0 +1,3 @@
+Server is running on http://localhost:3000
+Serving Modern Dental Aesthetics Website
+New Booking Received & saved to Firestore with ID: cqcXsmdSh9mKRRuwcnWW
